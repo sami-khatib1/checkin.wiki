@@ -1,9 +1,9 @@
 # home page
-* header:
-logo
-settings
-language
-country
-contact
-profile
-resturants
+## header
+* logo
+* settings
+* * language
+* * country
+* * contact
+* profile
+* resturants
